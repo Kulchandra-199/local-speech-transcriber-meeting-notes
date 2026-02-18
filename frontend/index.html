@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Voice to Text</h1>
+
+        <div class="mode-selector">
+            <label for="transcribeMode">Mode:</label>
+            <select id="transcribeMode">
+                <option value="transcribe">Auto-detect</option>
+                <option value="transcribe_hinglish">Hinglish (Hindi Script)</option>
+                <option value="transcribe_roman_hinglish">Hinglish (Roman Script)</option>
+            </select>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn start">
+                <span class="icon">🎙️</span> Start Recording
+            </button>
+            <button id="stopBtn" class="btn stop" disabled>
+                <span class="icon">⏹️</span> Stop Recording
+            </button>
+        </div>
+        <div class="status" id="status">Ready to record</div>
+        <div class="result-container">
+            <h3>Transcription:</h3>
+            <div id="output" class="output-box"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

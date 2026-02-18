@@ -1,0 +1,18 @@
+{
+  "text": "Hello. I can do Hindi and English both. Hindi bhi ho jayega. Mandar.",
+  "segments": [
+    {
+      "speaker": "UNKNOWN",
+      "start": 0.27,
+      "end": 6.62,
+      "text": " Hello. I can do Hindi and English both. Hindi bhi ho jayega. Mandar."
+    }
+  ],
+  "metadata": {
+    "audio_duration": 8.56,
+    "detected_language": "en",
+    "model": "faster-whisper-medium",
+    "diarization_available": false,
+    "timestamp": "2026-02-09_14-20-49"
+  }
+}

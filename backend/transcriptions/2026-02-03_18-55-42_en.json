@@ -1,0 +1,54 @@
+{
+  "text": "I am working on the first part.  He doesn't have any previous form. He is a straight talk to expert.  Yes, that's right.  Forget that. If we can remove it, then we can remove it.  See, this form is an important idea. We can't do it straight.  Ok, I am blank in relation.  I have a bad job.",
+  "segments": [
+    {
+      "speaker": "UNKNOWN",
+      "start": 0.0,
+      "end": 8.0,
+      "text": " I am working on the first part."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 8.0,
+      "end": 12.29,
+      "text": " He doesn't have any previous form. He is a straight talk to expert."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 12.29,
+      "end": 14.29,
+      "text": " Yes, that's right."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 14.29,
+      "end": 20.98,
+      "text": " Forget that. If we can remove it, then we can remove it."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 20.98,
+      "end": 24.98,
+      "text": " See, this form is an important idea. We can't do it straight."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 24.98,
+      "end": 29.18,
+      "text": " Ok, I am blank in relation."
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 29.18,
+      "end": 32.18,
+      "text": " I have a bad job."
+    }
+  ],
+  "metadata": {
+    "audio_duration": 32.64,
+    "detected_language": "en",
+    "model": "faster-whisper-medium",
+    "diarization_available": false,
+    "timestamp": "2026-02-03_18-55-42"
+  }
+}

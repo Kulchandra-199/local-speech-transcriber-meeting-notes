@@ -1,0 +1,30 @@
+{
+  "text": "Hello, hello, hello, hello, hello, hello  Hello  Hi",
+  "segments": [
+    {
+      "speaker": "UNKNOWN",
+      "start": 0.02,
+      "end": 4.5,
+      "text": " Hello, hello, hello, hello, hello, hello"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 4.5,
+      "end": 5.5,
+      "text": " Hello"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 5.5,
+      "end": 6.53,
+      "text": " Hi"
+    }
+  ],
+  "metadata": {
+    "audio_duration": 7.82,
+    "detected_language": "en",
+    "model": "faster-whisper-medium",
+    "diarization_available": false,
+    "timestamp": "2026-02-09_14-20-24"
+  }
+}

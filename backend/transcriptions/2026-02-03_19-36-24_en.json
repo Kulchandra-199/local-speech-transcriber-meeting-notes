@@ -1,0 +1,48 @@
+{
+  "text": "Start recording, start recording bro, let's see  Sit on A2  I will sit on A2 on the wrong floor today  Ok  I mean we have a meeting, we can have a meeting  If we go, we can do it after they leave",
+  "segments": [
+    {
+      "speaker": "UNKNOWN",
+      "start": 1.04,
+      "end": 5.04,
+      "text": " Start recording, start recording bro, let's see"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 6.46,
+      "end": 7.46,
+      "text": " Sit on A2"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 7.46,
+      "end": 11.03,
+      "text": " I will sit on A2 on the wrong floor today"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 11.03,
+      "end": 13.86,
+      "text": " Ok"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 13.86,
+      "end": 16.86,
+      "text": " I mean we have a meeting, we can have a meeting"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "start": 16.86,
+      "end": 20.46,
+      "text": " If we go, we can do it after they leave"
+    }
+  ],
+  "metadata": {
+    "audio_duration": 20.58,
+    "detected_language": "en",
+    "model": "faster-whisper-medium",
+    "diarization_available": false,
+    "timestamp": "2026-02-03_19-36-24"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Hinglish conversation with Hindi words in Roman script like kya, hai, hinglish conversation with Hindi words in Roman script like kya, hai, theek",
+  "segments": [
+    {
+      "speaker": "UNKNOWN",
+      "start": 1.04,
+      "end": 16.04,
+      "text": " Hinglish conversation with Hindi words in Roman script like kya, hai, hinglish conversation with Hindi words in Roman script like kya, hai, theek"
+    }
+  ],
+  "metadata": {
+    "audio_duration": 16.62,
+    "detected_language": "en",
+    "model": "faster-whisper-medium",
+    "diarization_available": false,
+    "timestamp": "2026-02-03_19-35-41"
+  }
+}
